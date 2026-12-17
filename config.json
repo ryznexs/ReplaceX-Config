@@ -1,0 +1,33 @@
+{
+  "app_info": {
+    "latest_version": "0.9.9",
+    "changelog": "Предв тест",
+    "btn1_text": "Скачать",
+    "btn2_text": "Яндекс Диск",
+    "btn1_url": "https://ryznexs.pythonanywhere.com/Ryznexs",
+    "btn2_url": "https://majestic-mods.ru/load/soft/replacex_0_9_0_beta/14-1-0-192"
+  },
+  "notification": {
+    "id": 0,
+    "title": "-",
+    "message": "-",
+    "btn1_text": "Скачать",
+    "btn2_text": "Скачать 2",
+    "btn1_url": "https://ryznexs.pythonanywhere.com/Ryznexs",
+    "btn2_url": "https://ryznexs.pythonanywhere.com/Ryznexs"
+  },
+  "donators": [
+    { "name": "Аноним", "amount": 50 },
+    { "name": "megadobry", "amount": 100 },
+    { "name": "Miguel", "amount": 20 },
+    { "name": "Аноним x2", "amount": 50 }
+  ],
+  "links": {
+    "telegram": "https://t.me/replacexDev",
+    "donate": "https://www.donationalerts.com/r/kot6366363",
+    "license": "https://github.com/ryznexs/ReplaceX-for-GTA-V/blob/ReplaceX/LICENSE",
+     "github": "https://github.com/ryznexs/ReplaceX-for-GTA-V",
+    "youtube_guide": "https://youtu.be/HCGKv_JUYN4?si=5mcrGIDHskofSCPe",
+    "site_guide": "https://ryznexs.pythonanywhere.com/Ryznexs"
+  }
+}
